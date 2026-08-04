@@ -1,0 +1,9 @@
+Pull-request gate:
+1. syntax and static checks;
+2. architecture-boundary check;
+3. unit and component tests;
+4. integration and contract tests;
+5. security regression tests;
+6. coverage trend review;
+7. no unresolved critical or high risk;
+8. manual approval for production-impacting migrations.

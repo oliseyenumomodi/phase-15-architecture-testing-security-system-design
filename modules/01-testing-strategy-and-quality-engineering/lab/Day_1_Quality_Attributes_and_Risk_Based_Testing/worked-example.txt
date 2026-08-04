@@ -1,0 +1,10 @@
+Risk: two users reserve the final unit at the same time
+Impact: overselling, refund cost, damaged trust
+Likelihood: medium under promotion traffic
+Controls:
+- atomic reservation rule;
+- unique idempotency key;
+- integration test with concurrent requests;
+- alert when available stock becomes negative;
+Release gate:
+- zero oversell in controlled concurrency test.
