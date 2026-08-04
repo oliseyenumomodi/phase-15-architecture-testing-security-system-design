@@ -1,0 +1,9 @@
+Panel sequence:
+1. Original architecture and risk register.
+2. Test strategy and defect-detection evidence.
+3. Refactored dependency boundaries and ADRs.
+4. Object-level authorization abuse test.
+5. Notification outage and graceful degradation.
+6. Workload assumptions and scaled design.
+7. Before-and-after metrics and remaining debt.
+8. Rollback, monitoring and next actions.

@@ -1,0 +1,8 @@
+Assumptions:
+- 20,000 monthly active operators;
+- 2,000 active during peak hour;
+- 8 requests per operator per hour;
+- peak average: about 4.5 requests/second;
+- design test: 15 requests/second with 30% headroom;
+- P95 read latency objective: 250 ms;
+- order writes require idempotency and stock consistency.

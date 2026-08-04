@@ -1,0 +1,8 @@
+Notification failure policy:
+- order creation commits before notification;
+- notification call timeout: 800 ms;
+- one retry with jitter for transport failure;
+- circuit opens after repeated failures;
+- order response remains successful with notificationPending=true;
+- retry job is idempotent;
+- operations alert receives correlation ID.

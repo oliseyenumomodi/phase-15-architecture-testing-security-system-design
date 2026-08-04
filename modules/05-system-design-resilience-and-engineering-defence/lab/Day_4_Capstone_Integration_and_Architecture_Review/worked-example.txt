@@ -1,0 +1,6 @@
+Release evidence map:
+Q-01 oversell -> reservation tests + atomic inventory adapter
+Q-02 cross-account disclosure -> actor-scoped repository + security test
+A-03 domain isolation -> forbidden-import checker
+R-02 notification outage -> timeout + circuit breaker + degraded response
+P-01 peak workload -> local smoke profile + capacity assumptions

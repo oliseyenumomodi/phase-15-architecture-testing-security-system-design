@@ -1,0 +1,9 @@
+Cache decision:
+Data: public product summary
+Key: product:{id}:v{catalogVersion}
+TTL: 5 minutes
+Invalidation: catalog publication event
+Not cached:
+- actor-specific order data;
+- authorization decisions;
+- stock reservation result.
