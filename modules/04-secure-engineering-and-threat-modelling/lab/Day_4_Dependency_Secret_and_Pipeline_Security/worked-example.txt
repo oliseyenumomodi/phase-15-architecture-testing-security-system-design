@@ -1,0 +1,8 @@
+Pipeline security gate:
+- dependency inventory generated;
+- lockfile committed and reviewed;
+- no high-severity unresolved advisory;
+- secrets scan passes;
+- build artifact SHA-256 recorded;
+- deployment requires protected environment approval;
+- release identity cannot modify source history.

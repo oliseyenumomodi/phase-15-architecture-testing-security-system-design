@@ -1,0 +1,7 @@
+Finding: object-level access control is enforced only in HTTP handler.
+Risk: background job and future API can call repository without ownership filter.
+Repair:
+- repository method requires actor scope;
+- application service performs authorization;
+- security regression tests cover HTTP and direct service call;
+- audit records denial without target data.

@@ -1,0 +1,10 @@
+Tabletop:
+A deployment accidentally removes customer ownership filtering.
+Expected response:
+1. alert on unusual cross-account denial/success pattern;
+2. stop further deployment;
+3. contain affected endpoint;
+4. preserve logs and release hash;
+5. restore last trusted release;
+6. assess exposure and notification duties;
+7. add regression test and architectural control.

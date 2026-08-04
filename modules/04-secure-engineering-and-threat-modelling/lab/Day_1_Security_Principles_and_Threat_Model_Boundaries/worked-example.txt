@@ -1,0 +1,9 @@
+Abuse case: customer requests another customer's order
+Asset: order status and delivery data
+Boundary: authenticated HTTP request -> order repository
+Controls:
+- actor identity supplied by authentication layer;
+- repository query includes actor.customerId;
+- stable forbidden response;
+- audit event without disclosing target order;
+- automated object-level authorization test.
