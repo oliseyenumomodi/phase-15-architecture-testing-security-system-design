@@ -1,0 +1,10 @@
+ADR-004: Keep a modular monolith for order operations
+Status: Accepted
+Context: one team, moderate load, strong transactional consistency need
+Decision: modules with enforced imports in one deployable process
+Alternatives: microservices; unstructured layered monolith
+Consequences:
++ simpler transactions and deployment
++ clear future extraction seams
+- one process-level scaling unit
+Review trigger: sustained independent scaling or team ownership conflict

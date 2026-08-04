@@ -1,0 +1,13 @@
+Decision: separate order policy from HTTP and persistence.
+
+Benefits:
+- domain rules can be unit tested;
+- storage can change independently;
+- HTTP validation cannot bypass business invariants.
+
+Costs:
+- more interfaces and composition code;
+- developers must understand dependency direction.
+
+Fitness function:
+domain/ may not import infrastructure/ or http/.

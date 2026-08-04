@@ -1,0 +1,13 @@
+src/
+  domain/
+    order.js
+  application/
+    create-order.js
+    ports.js
+  infrastructure/
+    in-memory-order-repository.js
+    inventory-adapter.js
+  http/
+    router.js
+    server.js
+  composition.js
