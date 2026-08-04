@@ -1,0 +1,100 @@
+
+> illumination-gate-enterprise-quality-project@1.0.0 quality
+> npm run syntax && npm run architecture && npm test
+
+
+> illumination-gate-enterprise-quality-project@1.0.0 syntax
+> node scripts/check-syntax.mjs
+
+Syntax check passed for 32 files.
+
+> illumination-gate-enterprise-quality-project@1.0.0 architecture
+> node scripts/check-boundaries.mjs
+
+Architecture boundary check passed.
+
+> illumination-gate-enterprise-quality-project@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: source dependencies respect the architecture rules
+ok 1 - source dependencies respect the architecture rules
+  ---
+  duration_ms: 18.740446
+  type: 'test'
+  ...
+# Subtest: create-order response preserves the public contract
+ok 2 - create-order response preserves the public contract
+  ---
+  duration_ms: 2.263001
+  type: 'test'
+  ...
+# Subtest: HTTP create and owned read workflow
+ok 3 - HTTP create and owned read workflow
+  ---
+  duration_ms: 31.07086
+  type: 'test'
+  ...
+# Subtest: another customer cannot read an order by guessing its ID
+ok 4 - another customer cannot read an order by guessing its ID
+  ---
+  duration_ms: 2.344933
+  type: 'test'
+  ...
+# Subtest: client cannot supply customerId in the order command
+ok 5 - client cannot supply customerId in the order command
+  ---
+  duration_ms: 0.262049
+  type: 'test'
+  ...
+# Subtest: unexpected internal errors do not leak stack or implementation detail
+ok 6 - unexpected internal errors do not leak stack or implementation detail
+  ---
+  duration_ms: 0.80768
+  type: 'test'
+  ...
+# Subtest: circuit opens after repeated failures and later probes recovery
+ok 7 - circuit opens after repeated failures and later probes recovery
+  ---
+  duration_ms: 1.120735
+  type: 'test'
+  ...
+# Subtest: create order reserves stock, records audit and sends notification
+ok 8 - create order reserves stock, records audit and sends notification
+  ---
+  duration_ms: 1.791521
+  type: 'test'
+  ...
+# Subtest: idempotent replay does not reserve stock twice
+ok 9 - idempotent replay does not reserve stock twice
+  ---
+  duration_ms: 0.308919
+  type: 'test'
+  ...
+# Subtest: notification failure produces a safe degraded result
+ok 10 - notification failure produces a safe degraded result
+  ---
+  duration_ms: 0.271453
+  type: 'test'
+  ...
+# Subtest: order entity enforces identifiers and quantity
+ok 11 - order entity enforces identifiers and quantity
+  ---
+  duration_ms: 0.686189
+  type: 'test'
+  ...
+# Subtest: create command rejects negative quantity and unexpected fields
+ok 12 - create command rejects negative quantity and unexpected fields
+  ---
+  duration_ms: 0.500854
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 192.474348

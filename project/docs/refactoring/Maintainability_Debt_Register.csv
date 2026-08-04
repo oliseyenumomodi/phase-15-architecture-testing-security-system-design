@@ -1,0 +1,6 @@
+DebtID,Area,Evidence,Consequence,Priority,Remediation,Owner,Status
+D-01,Storage,In-memory repository only,No durable recovery,High,Implement transactional database adapter,Platform team,Open
+D-02,Idempotency,In-memory result store,Restart loses replay protection,High,Use durable scoped store,Platform team,Open
+D-03,Notification,No retry worker,Pending notifications remain manual,Medium,Add idempotent background worker,Operations team,Open
+D-04,Identity,Headers simulate authentication,Not production identity,High,Integrate trusted authentication middleware,Security team,Open
+D-05,Load testing,Local smoke only,Capacity uncertainty,Medium,Run staged k6 scenarios,Performance owner,Open

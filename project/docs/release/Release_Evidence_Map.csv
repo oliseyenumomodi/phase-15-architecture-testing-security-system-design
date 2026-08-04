@@ -1,0 +1,9 @@
+RequirementOrRisk,DecisionOrControl,AutomatedEvidence,ManualEvidence,Status
+Q-01 Duplicate create,Scoped idempotency,create-order replay test,ADR-002,Pass
+Q-02 Invalid stock,Domain invariant,order-domain and create-order tests,Quality register,Pass
+Q-03 Cross-account disclosure,Ownership authorization,access-control test,Threat model,Pass
+Q-04 Provider outage,Circuit breaker and degraded flag,circuit-breaker and failure tests,ADR-003,Pass
+Architecture boundary,Inward dependency rule,architecture test and script,ADR-001,Pass
+API compatibility,Contract response keys,contract test,API contract,Pass
+Capacity objective,Local load smoke,load-smoke-report.json,Capacity assumptions,Pass
+Release integrity,SHA-256 manifest,release-verify script,Supply-chain review,Pass

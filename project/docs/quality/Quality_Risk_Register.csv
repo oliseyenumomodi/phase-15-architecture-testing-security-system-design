@@ -1,0 +1,8 @@
+RiskID,Capability,QualityAttribute,FailureMode,Impact,Likelihood,Control,Evidence,Threshold,Status
+Q-01,Order creation,Reliability,Duplicate request creates two orders,High,High,Idempotency store,Unit and contract test,One order and one stock reservation,Pass
+Q-02,Inventory,Correctness,Order reserves unavailable stock,High,Medium,Domain invariant,Unit test,No negative stock,Pass
+Q-03,Order read,Security,Cross-customer order disclosure,Critical,Medium,Ownership authorization,Security regression test,HTTP 403 without disclosure,Pass
+Q-04,Notification,Reliability,Provider outage blocks order creation,Medium,Medium,Circuit breaker and degraded mode,Failure simulation,Order created with pending flag,Pass
+Q-05,Public API,Compatibility,Response contract changes silently,High,Medium,Contract test,Contract suite,Required fields unchanged,Pass
+Q-06,Deployment,Integrity,Artifact modified after verification,High,Low,SHA-256 manifest,Release verification,Every release file hashed,Pass
+Q-07,Peak traffic,Performance,P95 exceeds objective,Medium,Medium,Load smoke and capacity review,120 request smoke,P95 below 250 ms locally,Pass

@@ -1,0 +1,8 @@
+Step,Area,Change,PreservedBehaviour,NewEvidence
+1,Domain,Extract identifier and quantity invariants,Valid order still created,Domain unit tests
+2,Application,Extract create-order use case,Created response maintained,Component tests
+3,Persistence,Introduce repository port,Order remains retrievable,Repository and integration tests
+4,Security,Use authenticated actor rather than body customerId,Owned customer can create,Security tests
+5,Reliability,Add idempotency,Retry returns same order,Replay test
+6,Notification,Add circuit breaker and pending flag,Order survives provider outage,Failure test
+7,Architecture,Enforce dependency direction,Runtime behaviour unchanged,Architecture fitness test

@@ -1,0 +1,331 @@
+{
+  "generatedAt": "2026-08-01T07:20:18.773Z",
+  "project": "Enterprise Refactoring and Quality Assurance Project",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 53,
+      "sha256": "99a01e1a62bbdc113ac80aa1dfe114713aeb15669a1853ccb68e21fb8801aa1f"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 53,
+      "sha256": "62193c7a57ff3a17ecb10c9c475e1243326142b168e38b7ba20cbc13a0672a6f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 597,
+      "sha256": "f5e7e7972ee2d6659af94edc9bb67de6a19e55929382799e0c473376930dc2b3"
+    },
+    {
+      "path": "docs/architecture/Container_and_Component_View.md",
+      "bytes": 529,
+      "sha256": "218b0b34065545786b29c8ba4769a80456a4fbebc3d4845c9c816e851d7e1113"
+    },
+    {
+      "path": "docs/architecture/System_Context.md",
+      "bytes": 500,
+      "sha256": "9be36338de30d8e98adc6bf46f9c8aa191250d9bcf68a3a0ad628ab3babc4d47"
+    },
+    {
+      "path": "docs/architecture/adrs/ADR-001-modular-monolith.md",
+      "bytes": 654,
+      "sha256": "3689a996a3b8a47ff86739834eb2839af5472d6d5b4717cf69ee09b67bc8b965"
+    },
+    {
+      "path": "docs/architecture/adrs/ADR-002-idempotent-order-creation.md",
+      "bytes": 426,
+      "sha256": "2e1e9be8ad6527633f3ce156a01199bc6ad9bd273cc740b306032777480b21b5"
+    },
+    {
+      "path": "docs/architecture/adrs/ADR-003-degraded-notification.md",
+      "bytes": 402,
+      "sha256": "2f25b97ddce76b59697663b06c4d7731ffefb021dacb21703be37fbad5c70ca2"
+    },
+    {
+      "path": "docs/operations/Resilience_Runbook.md",
+      "bytes": 600,
+      "sha256": "dbe3d7d7dfff91e868414aff8cab1bc099ff2759fe53d6248f718a473ec895b0"
+    },
+    {
+      "path": "docs/quality/Quality_Risk_Register.csv",
+      "bytes": 1132,
+      "sha256": "c64f2122d90a9977383cf31d56b89dea20321017477b1d8c0847a187f38879eb"
+    },
+    {
+      "path": "docs/quality/Test_Strategy.md",
+      "bytes": 885,
+      "sha256": "3855a550495a5fe04108240a44a3bece31a88439cfdf9647d920ec4e34ffa88d"
+    },
+    {
+      "path": "docs/refactoring/Code_Smell_Assessment.md",
+      "bytes": 399,
+      "sha256": "2a85f78da4f1d5696d9998797adc105b6e4b3504b333e5578f569088897fe2ea"
+    },
+    {
+      "path": "docs/refactoring/Legacy_Migration_Plan.md",
+      "bytes": 545,
+      "sha256": "9366cb344edf074de3ff284f64449204c8abe2b0060c16b9a404aeaf37c02e0e"
+    },
+    {
+      "path": "docs/refactoring/Maintainability_Debt_Register.csv",
+      "bytes": 691,
+      "sha256": "283ad062d80f73eb01de4a139152253866ec2be833fce5934b422028e5884804"
+    },
+    {
+      "path": "docs/refactoring/Refactoring_Log.csv",
+      "bytes": 696,
+      "sha256": "e8917cd2bc8e4e1a75fc53912d21a51d40d53d7e753e8e832b47b721edc43110"
+    },
+    {
+      "path": "docs/release/Release_Evidence_Map.csv",
+      "bytes": 770,
+      "sha256": "7a6db5df91b40a73f574c24752fea25febe6556abea3541044aec65ba615fb33"
+    },
+    {
+      "path": "docs/release/load-smoke-report.json",
+      "bytes": 274,
+      "sha256": "43cd6c8a5ff9927871b285360e2842fb2d6a528526854d4dc3f361b7410435dc"
+    },
+    {
+      "path": "docs/release/quality-gate-output.txt",
+      "bytes": 2729,
+      "sha256": "7256539d54f629a171e9dd98daf5526001b9730d173dd3e596253a463f7c3c49"
+    },
+    {
+      "path": "docs/release/quality-gate-report.json",
+      "bytes": 1000,
+      "sha256": "9c7cffe67f397f80a5049642dfe85b39aeaef7789cb080bca81ed58c7a0e6b8b"
+    },
+    {
+      "path": "docs/requirements/API_Contract.md",
+      "bytes": 565,
+      "sha256": "a0ec9fbad1e6751bbe048d28466665be0e428e905cc57e0765bd7a91d79e5ad3"
+    },
+    {
+      "path": "docs/security/Application_Security_Risk_Matrix.csv",
+      "bytes": 905,
+      "sha256": "6b253009d1f29b1909fe3626ab4bb07c03bb550626ef510b375d2af82fc2acee"
+    },
+    {
+      "path": "docs/security/Incident_Tabletop.md",
+      "bytes": 704,
+      "sha256": "de04869e3b399ff3388576931e7b14ba7589e7b6186c37e752da4c10743670cc"
+    },
+    {
+      "path": "docs/security/Supply_Chain_Review.md",
+      "bytes": 529,
+      "sha256": "b23f0b2db408304ba9060c79770c5a27b293fa9fcb99104ac88f014f45f5407d"
+    },
+    {
+      "path": "docs/security/Threat_Model.md",
+      "bytes": 913,
+      "sha256": "fe896e228bf569c739a5a0dc12e2e2efaf18df992a9bdf39bd20530498cc4b5e"
+    },
+    {
+      "path": "docs/system-design/Capacity_Assumptions.md",
+      "bytes": 491,
+      "sha256": "7abf0324c169f2af0ddba364870bcfdbabf27eae3708f62e55666a26d772e222"
+    },
+    {
+      "path": "docs/system-design/Scaled_Architecture.md",
+      "bytes": 657,
+      "sha256": "ae9160d4e35a79998166b9b94c02f46a6457e0d948c6e5c62c37ce929e47f63d"
+    },
+    {
+      "path": "examples/k6/order-smoke.js",
+      "bytes": 664,
+      "sha256": "8df47c0164abec4b4766365e1b3d961302a29a732a78dd313812b94652d69ec9"
+    },
+    {
+      "path": "examples/playwright/critical-flow.spec.ts",
+      "bytes": 641,
+      "sha256": "00bbd8f045fb2761f96aa2f577f79f45acd9c8679c3c517086f5b3d4ca4b78ef"
+    },
+    {
+      "path": "examples/vitest/README.md",
+      "bytes": 273,
+      "sha256": "1ab9c896c8b0ead2363b16ee83a368e709be6b5db549df7ab454d8c421eab76f"
+    },
+    {
+      "path": "fixtures/orders.json",
+      "bytes": 416,
+      "sha256": "735ae36e60596937ac2ef2105115d877788754b98d81f3b9a06e2d3e2589c86c"
+    },
+    {
+      "path": "fixtures/stock.json",
+      "bytes": 54,
+      "sha256": "beb1b3c5a7a162731a4eff9a8d48d2124d3e2046038301e6fa0ec06c19dbc4f2"
+    },
+    {
+      "path": "legacy/legacy-order-service.js",
+      "bytes": 1069,
+      "sha256": "3a1cbea3c0b900d6d348c9b2b6fa55f5064531402f59e7fa9b948ccee0da0a91"
+    },
+    {
+      "path": "package.json",
+      "bytes": 578,
+      "sha256": "a6cb61f96476a779e95fbea2e2a163e320153fc55186e5b55155d77a261cab67"
+    },
+    {
+      "path": "scripts/check-boundaries.mjs",
+      "bytes": 2102,
+      "sha256": "a7faa73e467d99b535ca2ed1110c3f29bbc37e445638fd5fbf171dca68e07c2e"
+    },
+    {
+      "path": "scripts/check-syntax.mjs",
+      "bytes": 984,
+      "sha256": "4d9bf4bafcb198f6e496e68de5ecbce4705130116c8fbc5354bbedc2359c6d1f"
+    },
+    {
+      "path": "scripts/load-smoke.mjs",
+      "bytes": 2176,
+      "sha256": "2e1721a6bb4f2a31fc52df710962037d9d549c836cb1aed1431d2bc2a0f0fac7"
+    },
+    {
+      "path": "scripts/release-verify.mjs",
+      "bytes": 1218,
+      "sha256": "25827fd8f436fc5140551545ff078ed3e66228af081c0574f812d5a0e6c03c12"
+    },
+    {
+      "path": "src/application/authorization.js",
+      "bytes": 478,
+      "sha256": "4f7112a06715401ecb03781c14c99eceea60657a8f0b6a9c19a0d41ed1d81b67"
+    },
+    {
+      "path": "src/application/create-order.js",
+      "bytes": 1936,
+      "sha256": "3f7dd5f1481180b74885fd30c1c616d9731a95b5ff65f84408fa22065f15b249"
+    },
+    {
+      "path": "src/application/get-order.js",
+      "bytes": 599,
+      "sha256": "ad170faa34300aa39399862597e1f565d438ac3d470e95c53953b480fd04431e"
+    },
+    {
+      "path": "src/composition.js",
+      "bytes": 2115,
+      "sha256": "f8de7c3c4858c24ca269b13a36e129d25705c9f723cf9479cdc2f377af384297"
+    },
+    {
+      "path": "src/domain/errors.js",
+      "bytes": 967,
+      "sha256": "97eca8fea53ec96d5f141dad854012dcd7c6977ea8b94a375345a5f41acac15b"
+    },
+    {
+      "path": "src/domain/order.js",
+      "bytes": 1590,
+      "sha256": "7e2639dc7c7c61284271b231121f09ad0bc4522b8642604198569c3797df3809"
+    },
+    {
+      "path": "src/http/router.js",
+      "bytes": 2943,
+      "sha256": "f6ab921838b62eb7baf4daa515d36767b5542b94fe974ae394fde9402e93d947"
+    },
+    {
+      "path": "src/http/server.js",
+      "bytes": 1501,
+      "sha256": "db42996556537de0d4af7e0635525f43f1e31b4c62da86b57240c7484aa645e9"
+    },
+    {
+      "path": "src/infrastructure/in-memory-idempotency-store.js",
+      "bytes": 390,
+      "sha256": "733560eb0349676c9ed66e384aa11eda71c26037ed741238fe04cf707d994e2a"
+    },
+    {
+      "path": "src/infrastructure/in-memory-inventory.js",
+      "bytes": 474,
+      "sha256": "0301b719364f97c9e44635c6f54429e2ecbf3bba25e177f1b1b23348f1629ae5"
+    },
+    {
+      "path": "src/infrastructure/in-memory-order-repository.js",
+      "bytes": 413,
+      "sha256": "8a786abcfd4aa5d148b0dae6bf1ee1625ec64aadd74b8362a98aac463a273360"
+    },
+    {
+      "path": "src/infrastructure/recording-audit.js",
+      "bytes": 205,
+      "sha256": "235f7600241241cfd12270761c1797fa53ddebbbe4d92146d8f0e3b6339f3735"
+    },
+    {
+      "path": "src/infrastructure/recording-notifier.js",
+      "bytes": 469,
+      "sha256": "67942498f9d1cc988d80231525abc03224011277f2ce68112d55268e34203be0"
+    },
+    {
+      "path": "src/infrastructure/sequential-id-factory.js",
+      "bytes": 204,
+      "sha256": "23dab3938385d875a44dc1d4d116aa0e6e046c56412d3003101db87ee61e55e3"
+    },
+    {
+      "path": "src/infrastructure/system-clock.js",
+      "bytes": 227,
+      "sha256": "62946c3446c19bd2d17da4dcfa9102d243e601bb68c92d3196984dec199c6a95"
+    },
+    {
+      "path": "src/infrastructure/trace-factory.js",
+      "bytes": 186,
+      "sha256": "b65a07c20b3fa834dfe40b2e21ef02d6901c7076ae622c5d99e004ccd31ee714"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 271,
+      "sha256": "4e21cb32473ec50cc41e81b62142f2e483750c4b32199609d1cc59a5fee9e65b"
+    },
+    {
+      "path": "src/resilience/circuit-breaker.js",
+      "bytes": 943,
+      "sha256": "e7510842d3e8fa5b07b214262e739c38813918bcb80b73695d7e652e2b09155f"
+    },
+    {
+      "path": "src/resilience/circuit-breaking-notifier.js",
+      "bytes": 171,
+      "sha256": "42f160c7b5d7947ab5d5f93d1cc5e47c51b9b6d73d2100462813b39afcedbfe3"
+    },
+    {
+      "path": "src/security/actor.js",
+      "bytes": 634,
+      "sha256": "a6fac40d37a36530997f9548c54be22d366bb657eb515a4fdb2ce40b564cca95"
+    },
+    {
+      "path": "tests/architecture/dependency-rule.test.js",
+      "bytes": 304,
+      "sha256": "d30dab6d4436ddf9fef4cbabe52275ae833a848febbcdb00e45cd617d8390da0"
+    },
+    {
+      "path": "tests/contract/order-api.contract.test.js",
+      "bytes": 830,
+      "sha256": "d927dfda5783cea8a110bf40920784f1f66ab5860bd9adbb7cf938cd94cfb59f"
+    },
+    {
+      "path": "tests/integration/http-api.test.js",
+      "bytes": 1345,
+      "sha256": "c22d71fd721a8418054aa129cee2cd3338d66a3eea6b30e6d964060a9ff1260a"
+    },
+    {
+      "path": "tests/security/access-control.test.js",
+      "bytes": 1392,
+      "sha256": "d3b39327ee7ec4e3c3915b89c56a22c2184db3f1a0b98a2a1b4dab34684640cd"
+    },
+    {
+      "path": "tests/security/error-handling.test.js",
+      "bytes": 952,
+      "sha256": "66aca8662414b6349d53ba324bace4cf2822474d302fd1fdd76aeed22f3a8f1f"
+    },
+    {
+      "path": "tests/unit/circuit-breaker.test.js",
+      "bytes": 841,
+      "sha256": "df4106bbdf3250a2dbb4f26c9f7d831850d743c4af3734cc094f2f6b97233ed7"
+    },
+    {
+      "path": "tests/unit/create-order.test.js",
+      "bytes": 2247,
+      "sha256": "1c676ed6bab7a2a77b0780767d7f6e861dd6ecd0813319d945988ea4254b4806"
+    },
+    {
+      "path": "tests/unit/order-domain.test.js",
+      "bytes": 888,
+      "sha256": "5488be6a003e4aeaea1aa185234e49b31283cc1530885f00603e191ec61ce953"
+    }
+  ]
+}

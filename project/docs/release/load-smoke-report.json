@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-08-01T07:20:18.634Z",
+  "scope": "Local smoke test, not a production capacity test.",
+  "requests": 120,
+  "concurrency": 12,
+  "errors": 0,
+  "latencyMs": {
+    "min": 3.98,
+    "p50": 10.01,
+    "p95": 45.15,
+    "max": 62.52
+  },
+  "pass": true
+}

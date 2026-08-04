@@ -1,5 +1,20 @@
-# Phase 15 Starter Repository
+# Enterprise Refactoring and Quality Assurance Project
 
-Refactor the deliberately problematic legacy order service into a tested,
-modular, secure and resilient production candidate. Preserve public behaviour
-where required, document every trade-off and run the complete release gates.
+Phase 15 reference implementation for the Software Engineering Academy.
+
+The repository contains a deliberately unsafe legacy module and a refactored
+Enterprise Commerce Operations Service built with modern JavaScript and the
+stable Node.js test runner. It has no external runtime dependencies.
+
+## Run
+
+```bash
+npm run quality
+npm run load:smoke
+npm run release:verify
+```
+
+## Important
+
+All customers, stock, orders and incidents are fictional. The reference service
+does not process payments and must not be connected to production data.

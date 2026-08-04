@@ -1,0 +1,7 @@
+RiskID,Category,Scenario,Control,Test,ResidualRisk,Status
+S-01,Broken Access Control,Cross-customer order read,Ownership authorization,access-control.test.js,Authentication headers are simulated,Pass
+S-02,Security Misconfiguration,Internal errors exposed,Stable error mapping,error-handling.test.js,Operational logs require protection,Pass
+S-03,Software Supply Chain Failure,Artifact modified,Release hash manifest,release-verify.mjs,No signed provenance in reference,Pass
+S-04,Injection,Unexpected body fields alter ownership,Strict allowlist and parsing,access-control.test.js,Future adapters require parameterisation,Pass
+S-05,Insecure Design,Duplicate request creates two orders,Scoped idempotency,create-order.test.js,In-memory store is not durable,Pass
+S-06,Exceptional Conditions,Notification outage blocks order,Circuit breaker and degraded result,circuit-breaker.test.js,Retry worker absent,Pass
