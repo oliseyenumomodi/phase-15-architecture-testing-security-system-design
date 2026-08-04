@@ -1,0 +1,11 @@
+Before:
+if (role === "manager" || role === "admin") { ... }
+
+After:
+authorization.require(actor, "orders:approve");
+
+Preserved behaviour:
+- authorised actor can approve;
+- ordinary customer receives a stable forbidden error;
+- audit record is created;
+- duplicate approval remains idempotent.

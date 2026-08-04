@@ -1,0 +1,8 @@
+Debt item:
+Area: order approval policy
+Evidence: 14 changes in 3 months; 4 escaped defects; dependency cycle
+Impact: release delay and access-control risk
+Remediation: extract policy, add role matrix tests, break cycle
+Priority: high
+Owner: commerce platform team
+Exit evidence: architecture check and defect regression suite
