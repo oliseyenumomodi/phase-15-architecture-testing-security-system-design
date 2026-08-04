@@ -1,0 +1,21 @@
+# Enterprise Refactoring and Quality Assurance Project Requirements
+
+- selected existing system and baseline;
+- quality-risk register;
+- test strategy and executable release gate;
+- unit, integration, contract and critical browser evidence;
+- architecture drivers and context diagram;
+- clean target boundaries and dependency tests;
+- characterisation tests;
+- incremental refactoring record;
+- before-and-after maintainability evidence;
+- data-flow diagram and threat register;
+- versioned OWASP ASVS evidence matrix;
+- object-level access-control test;
+- safe validation and error evidence;
+- capacity and scale estimates;
+- cache, queue or load-balancing decision where justified;
+- timeout, retry and circuit-breaker design;
+- controlled failure and graceful-degradation evidence;
+- monitoring, rollback and recovery record;
+- engineering case study and oral defence.

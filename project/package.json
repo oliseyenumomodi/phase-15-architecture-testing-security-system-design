@@ -1,0 +1,18 @@
+{
+  "name": "illumination-gate-enterprise-quality-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Phase 15 fictional enterprise refactoring and quality assurance project",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "syntax": "node scripts/check-syntax.mjs",
+    "architecture": "node scripts/check-boundaries.mjs",
+    "test": "node --test",
+    "quality": "npm run syntax && npm run architecture && npm test",
+    "load:smoke": "node scripts/load-smoke.mjs",
+    "release:verify": "node scripts/release-verify.mjs"
+  }
+}

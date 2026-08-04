@@ -1,0 +1,8 @@
+Criterion,Weight
+Risk-based quality strategy,15
+Test implementation and release gate,20
+Architecture and dependency direction,15
+Safe legacy refactoring,15
+Threat model and security remediation,15
+System design and resilience,10
+Documentation and engineering defence,10
